@@ -75,7 +75,7 @@ tox -e unit
 
 ### Integration Tests
 
-Integration tests require a working Kubernetes cluster (via `Canonical K8s`) and a Juju controller. We **assume** you already have these set up. If not, refer to the official [Canonical K8s](https://documentation.ubuntu.com/canonical-kubernetes/release-1.32/) and [juju](https://juju.is/) documentation.
+Integration tests require a working Kubernetes cluster (via `Canonical K8s`) and a Juju controller. We **assume** you already have these set up. If not, refer to the official [Canonical K8s](https://documentation.ubuntu.com/canonical-kubernetes/release-1.36/) and [juju](https://juju.is/) documentation.
 
 **Important things to know before running the integration tests:**
 
